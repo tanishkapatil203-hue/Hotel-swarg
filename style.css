@@ -955,3 +955,84 @@ background-size:110%;
     }
 
 }
+/* ===== FINAL MOBILE FIX ===== */
+
+@media (max-width: 768px){
+
+    nav{
+        height:auto;
+        min-height:70px;
+        padding:10px 12px;
+        flex-direction:row;
+        justify-content:space-between;
+        align-items:center;
+    }
+
+    .logo{
+        display:flex;
+        align-items:center;
+        margin:0;
+    }
+
+    .logo img{
+        width:45px !important;
+        height:45px !important;
+        object-fit:contain;
+    }
+
+    .logo h2{
+        font-size:18px !important;
+        margin:0 0 0 8px;
+    }
+
+    .menu-links{
+        display:flex;
+        flex-wrap:nowrap;
+        justify-content:flex-end;
+        gap:8px;
+    }
+
+    .menu-links a{
+        margin:0 !important;
+        font-size:13px !important;
+        white-space:nowrap;
+    }
+
+    .hero{
+        height:100vh !important;
+        min-height:650px !important;
+        width:100% !important;
+        background-size:cover !important;
+        background-position:center center !important;
+        background-repeat:no-repeat !important;
+        overflow:hidden !important;
+    }
+
+    .hero-content{
+        width:90%;
+        max-width:500px;
+        margin:auto;
+    }
+
+    .hero-content h1{
+        font-size:34px !important;
+        line-height:1.2;
+    }
+
+    .hero-content p{
+        font-size:17px !important;
+        line-height:28px !important;
+    }
+
+    .hero-buttons{
+        display:flex;
+        flex-direction:row !important;
+        justify-content:center;
+        gap:10px;
+    }
+
+    .btn{
+        padding:12px 18px !important;
+        font-size:15px !important;
+    }
+}
