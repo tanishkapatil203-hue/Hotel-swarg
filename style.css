@@ -936,14 +936,22 @@ background-size:110%;
     font-size: 28px;
     font-weight: bold;
 }
+
 @media (max-width:768px){
 
     .hero{
-        height:100vh;
-        min-height:650px;
+        height:100vh !important;
+        min-height:600px !important;
         background-size:cover !important;
-        background-position:center !important;
+        background-position:center center !important;
         background-repeat:no-repeat !important;
+        overflow:hidden !important;
+    }
+
+    .hero-content{
+        width:90%;
+        max-width:500px;
+        margin:auto;
     }
 
 }
